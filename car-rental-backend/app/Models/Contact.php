@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Contact extends Model
+{
+    protected $table = 'contacts';
+
+    protected $fillable = [
+        'full_name',
+        'email',
+        'phone',
+        'subject',
+        'message',
+        'read',
+    ];
+
+    public $timestamps = false;
+
+    protected $casts = [
+        'read' => 'boolean',
+    ];
+}
