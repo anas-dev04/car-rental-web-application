@@ -1,0 +1,22 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+vendor/
+**/vendor/
+
+# Build & cache
+dist/
+build/
+bootstrap/cache/*.php
+storage/*.key
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
